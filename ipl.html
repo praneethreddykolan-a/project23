@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IPL Cricket Website</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f2f2f2;
+text-align:center;
+}
+
+header{
+background:#0b3d91;
+color:white;
+padding:20px;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+font-size:16px;
+background:#ff9800;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+.section{
+display:none;
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+}
+
+img{
+width:120px;
+margin:10px;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+}
+
+table, th, td{
+border:1px solid black;
+padding:10px;
+}
+
+</style>
+
+<script>
+
+function showPage(page){
+
+document.getElementById("home").style.display="none";
+document.getElementById("teams").style.display="none";
+document.getElementById("schedule").style.display="none";
+document.getElementById("runs").style.display="none";
+document.getElementById("wickets").style.display="none";
+
+document.getElementById(page).style.display="block";
+
+}
+
+</script>
+
+</head>
+
+<body onload="showPage('home')">
+
+<header>
+<h1>TATA IPL Cricket League</h1>
+<p>Indian Premier League Website</p>
+</header>
+
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('teams')">Teams</button>
+<button onclick="showPage('schedule')">Schedule</button>
+<button onclick="showPage('runs')">Most Runs</button>
+<button onclick="showPage('wickets')">Most Wickets</button>
+
+<div id="home" class="section">
+
+<h2>About IPL</h2>
+
+<p>
+The Indian Premier League started in 2008 and is the biggest T20 cricket
+league in the world. It features top international and Indian players
+competing for different city franchises.
+</p>
+
+</div>
+
+<div id="teams" class="section">
+
+<h2>IPL Teams</h2>
+
+<img src="https://tse2.mm.bing.net/th/id/OIP.vIzHWtKwrD_xVQaBKJ063gHaEG?pid=Api&P=0&h=180">
+<p>Chennai Super Kings</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/en/c/cd/Mumbai_Indians_Logo.svg">
+<p>Mumbai Indians</p>
+
+<img src="https://tse1.mm.bing.net/th/id/OIP.rLBOx6yY_zlKEFHnXn_RhQAAAA?pid=Api&P=0&h=180">
+<p>Royal Challengers Bengaluru</p>
+
+<img src="https://tse1.mm.bing.net/th/id/OIP.dwI36ZdDqKu-t5m3wf_geQHaLb?pid=Api&P=0&w=300&h=300">
+<p>Kolkata Knight Riders</p>
+
+<img src="https://tse1.mm.bing.net/th/id/OIP._SgF7HXspLYN6A7Xqtri1wHaHa?pid=Api&P=0&h=180">
+<p>Delhi Capitals</p>
+
+<img src="https://tse2.mm.bing.net/th/id/OIP.LGytUKVfamdj-BOFeI_CmAHaGi?pid=Api&P=0&h=180">
+<p>Rajasthan Royals</p>
+
+<img src="https://tse3.mm.bing.net/th/id/OIP.ZNzDONKnHMWFWBl_pQNNOwHaFj?pid=Api&P=0&h=180">
+<p>Sunrisers Hyderabad</p>
+
+</div>
+
+<div id="schedule" class="section">
+
+<h2>Sample IPL Match Schedule</h2>
+
+<table>
+
+<tr>
+<th>Date</th>
+<th>Match</th>
+<th>Venue</th>
+</tr>
+
+<tr>
+<td>5 April</td>
+<td>CSK vs MI</td>
+<td>Chennai</td>
+</tr>
+
+<tr>
+<td>6 April</td>
+<td>RCB vs KKR</td>
+<td>Bengaluru</td>
+</tr>
+
+<tr>
+<td>7 April</td>
+<td>RR vs DC</td>
+<td>Jaipur</td>
+</tr>
+
+<tr>
+<td>8 April</td>
+<td>SRH vs GT</td>
+<td>Hyderabad</td>
+</tr>
+
+</table>
+
+</div>
+
+<div id="runs" class="section">
+
+<h2>Highest Run Scorers in IPL History</h2>
+
+<table>
+
+<tr>
+<th>Player</th>
+<th>Runs</th>
+</tr>
+
+<tr>
+<td>Virat Kohli</td>
+<td>7263+</td>
+</tr>
+
+<tr>
+<td>Shikhar Dhawan</td>
+<td>6617+</td>
+</tr>
+
+<tr>
+<td>Rohit Sharma</td>
+<td>6211+</td>
+</tr>
+
+<tr>
+<td>David Warner</td>
+<td>6397+</td>
+</tr>
+
+<tr>
+<td>Suresh Raina</td>
+<td>5528</td>
+</tr>
+
+</table>
+
+</div>
+
+<div id="wickets" class="section">
+
+<h2>Highest Wicket Takers in IPL History</h2>
+
+<table>
+
+<tr>
+<th>Player</th>
+<th>Wickets</th>
+</tr>
+
+<tr>
+<td>Yuzvendra Chahal</td>
+<td>200+</td>
+</tr>
+
+<tr>
+<td>Dwayne Bravo</td>
+<td>183</td>
+</tr>
+
+<tr>
+<td>Piyush Chawla</td>
+<td>179+</td>
+</tr>
+
+<tr>
+<td>Amit Mishra</td>
+<td>174</td>
+</tr>
+
+<tr>
+<td>Lasith Malinga</td>
+<td>170</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
